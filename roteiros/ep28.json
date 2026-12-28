@@ -1,0 +1,74 @@
+{
+  "ep": 28,
+  "titulo": "5 SINAIS DE GOLPE",
+  "capa": [
+    "CASA PRO RÉVEILLON?",
+    "PODE SER GOLPE"
+  ],
+  "itens": [
+    "Preço bom demais",
+    "Pressa: \"tem outro\"",
+    "Pix pra outra pessoa",
+    "Foge de videochamada",
+    "Só fala no WhatsApp"
+  ],
+  "caiu_titulo": "CAIU? FAÇA ISSO:",
+  "caiu_passos": [
+    "Avise o banco e peça o MED",
+    "Guarde prints e conversas",
+    "Registre o B.O."
+  ],
+  "base_legal": "Estelionato: art. 171 do Código Penal",
+  "chaves": [
+    "réveillon",
+    "golpe",
+    "cinco",
+    "adiantado",
+    "preço",
+    "pressa",
+    "pix",
+    "videochamada",
+    "whatsapp",
+    "banco",
+    "MED",
+    "prints",
+    "boletim",
+    "crime",
+    "salva",
+    "segue"
+  ],
+  "falas": [
+    {
+      "fala": "Alugou casa pro réveillon e o dono quer tudo adiantado? Calma: na temporada a lei permite cobrar antes. O golpe está em outro lugar."
+    },
+    {
+      "fala": "São cinco sinais do falso aluguel. Salva esse vídeo antes de pagar."
+    },
+    {
+      "fala": "Um: preço bom demais. Casa na praia no réveillon pela metade do preço é isca."
+    },
+    {
+      "fala": "Dois: pressa. Tem outro interessado, fecha hoje. Pressa é a arma do golpista."
+    },
+    {
+      "fala": "Três: pede Pix pra outra pessoa. O nome da conta tem que ser o do dono ou da imobiliária."
+    },
+    {
+      "fala": "Quatro: foge de videochamada. Peça pra ele mostrar a casa ao vivo."
+    },
+    {
+      "fala": "Cinco: só fala no WhatsApp, fora da plataforma. Ali você fica sem proteção nenhuma."
+    },
+    {
+      "fala": "Caiu? Avise o banco e peça o MED, que é a devolução do Pix. Guarde os prints e registre boletim de ocorrência. Estelionato é crime."
+    },
+    {
+      "fala": "Salva pra quando precisar e segue o Teco. Amanhã tem mais."
+    }
+  ],
+  "celular": [
+    "ALUGUEL",
+    "NA PRAIA",
+    "Pix agora!"
+  ]
+}
