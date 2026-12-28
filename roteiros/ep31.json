@@ -1,0 +1,69 @@
+{
+  "ep": 31,
+  "titulo": "NO RESTAURANTE",
+  "capa": [
+    "10% É OBRIGATÓRIO?",
+    "NÃO É"
+  ],
+  "celular": [
+    "CONTA",
+    "+10% serviço",
+    "+ couvert"
+  ],
+  "itens": [
+    "10% é opcional",
+    "Couvert: só se avisado",
+    "Rolha: só se avisada",
+    "Preço tem que estar visível",
+    "Consumação: confira"
+  ],
+  "caiu_titulo": "COBRARAM SEM AVISAR?",
+  "caiu_passos": [
+    "Peça para tirar da conta",
+    "Guarde a nota fiscal",
+    "Reclame no Procon"
+  ],
+  "base_legal": "Direito à informação: art. 6º, III, e art. 31 do CDC",
+  "chaves": [
+    "restaurante",
+    "réveillon",
+    "opcional",
+    "couvert",
+    "rolha",
+    "preço",
+    "consumação",
+    "nota",
+    "procon",
+    "salva",
+    "segue"
+  ],
+  "falas": [
+    {
+      "fala": "Vai jantar fora na virada? Os dez por cento da conta não são obrigatórios."
+    },
+    {
+      "fala": "São cinco coisas que todo mundo devia saber no restaurante. Salva esse vídeo."
+    },
+    {
+      "fala": "Um: a taxa de serviço é opcional. Você pode pedir pra tirar da conta."
+    },
+    {
+      "fala": "Dois: couvert artístico só pode ser cobrado se você foi avisado antes, no cardápio ou na entrada."
+    },
+    {
+      "fala": "Três: taxa de rolha também. Só vale se estava informada antes."
+    },
+    {
+      "fala": "Quatro: preço tem que estar claro no cardápio. Preço escondido não pode virar surpresa na conta."
+    },
+    {
+      "fala": "Cinco: consumação mínima de festa? Confira o que foi combinado e o que está escrito no ingresso."
+    },
+    {
+      "fala": "Cobraram sem avisar? Peça pra tirar da conta, guarde a nota fiscal e reclame no Procon."
+    },
+    {
+      "fala": "Salva pra quando precisar e segue o Teco. Feliz ano novo!"
+    }
+  ]
+}

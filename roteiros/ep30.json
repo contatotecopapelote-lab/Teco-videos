@@ -1,0 +1,70 @@
+{
+  "ep": 30,
+  "titulo": "COBRANÇA INDEVIDA",
+  "capa": [
+    "COBRARAM A MAIS?",
+    "VOLTA EM DOBRO"
+  ],
+  "celular": [
+    "FATURA",
+    "R$ 89,90",
+    "cobrado 2x"
+  ],
+  "itens": [
+    "Confira a fatura",
+    "Ache o valor errado",
+    "Junte o comprovante",
+    "Reclame por escrito",
+    "Peça em dobro"
+  ],
+  "caiu_titulo": "NÃO RESOLVEU?",
+  "caiu_passos": [
+    "Registre no consumidor.gov.br",
+    "Procure o Procon",
+    "Juizado Especial Cível"
+  ],
+  "base_legal": "Devolução em dobro: art. 42, parágrafo único, do CDC",
+  "chaves": [
+    "cobrança",
+    "dobro",
+    "cinco",
+    "fatura",
+    "errado",
+    "comprovante",
+    "escrito",
+    "consumidor",
+    "procon",
+    "juizado",
+    "salva",
+    "segue"
+  ],
+  "falas": [
+    {
+      "fala": "Te cobraram duas vezes ou cobraram algo que você não contratou? Esse dinheiro pode voltar em dobro."
+    },
+    {
+      "fala": "É a lei que diz. São cinco passos. Salva esse vídeo."
+    },
+    {
+      "fala": "Um: confira a fatura linha por linha, todo mês."
+    },
+    {
+      "fala": "Dois: ache o valor errado. Cobrança repetida, serviço que você não pediu, taxa que não estava no contrato."
+    },
+    {
+      "fala": "Três: junte o comprovante. Print da fatura, contrato e o que você já pagou."
+    },
+    {
+      "fala": "Quatro: reclame por escrito e anote o protocolo. Ligação sem protocolo não prova nada."
+    },
+    {
+      "fala": "Cinco: peça a devolução em dobro do que pagou a mais, com correção. Só não vale se a empresa provar que foi um engano justificável."
+    },
+    {
+      "fala": "Não resolveu? Registre no consumidor ponto gov ponto br, procure o Procon ou o Juizado Especial Cível."
+    },
+    {
+      "fala": "Salva pra quando precisar e segue o Teco. Amanhã tem mais."
+    }
+  ]
+}

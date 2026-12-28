@@ -1,0 +1,71 @@
+{
+  "ep": 32,
+  "titulo": "5 SINAIS DE GOLPE",
+  "capa": [
+    "BOLETO DO IPVA?",
+    "PODE SER GOLPE"
+  ],
+  "celular": [
+    "IPVA 2027",
+    "desconto 30%",
+    "pague hoje"
+  ],
+  "itens": [
+    "Chegou por mensagem",
+    "Desconto grande demais",
+    "Site parecido",
+    "Beneficiário estranho",
+    "Pressa: \"vence hoje\""
+  ],
+  "caiu_titulo": "CAIU? FAÇA ISSO:",
+  "caiu_passos": [
+    "Avise o banco na hora",
+    "Guarde boleto e mensagens",
+    "Registre o B.O."
+  ],
+  "base_legal": "Estelionato: art. 171 do Código Penal",
+  "chaves": [
+    "ipva",
+    "golpe",
+    "cinco",
+    "mensagem",
+    "desconto",
+    "site",
+    "beneficiário",
+    "pressa",
+    "sefaz",
+    "banco",
+    "boletim",
+    "salva",
+    "segue"
+  ],
+  "falas": [
+    {
+      "fala": "Ano novo, IPVA chegando. E com ele o golpe do boleto falso."
+    },
+    {
+      "fala": "São cinco sinais que entregam. Salva esse vídeo antes de pagar."
+    },
+    {
+      "fala": "Um: boleto chegou por mensagem, e-mail ou rede social. Pegue sempre no site da Secretaria da Fazenda do seu estado ou no app do banco."
+    },
+    {
+      "fala": "Dois: desconto grande demais. Desconto de verdade é o que o seu estado anuncia."
+    },
+    {
+      "fala": "Três: site parecido com o oficial, com endereço estranho. Confira o endereço com calma."
+    },
+    {
+      "fala": "Quatro: na hora de pagar, o beneficiário não é o governo do seu estado. Parou aí."
+    },
+    {
+      "fala": "Cinco: pressa. Vence hoje, multa amanhã. Pressa é a arma do golpista."
+    },
+    {
+      "fala": "Caiu? Avise o banco na hora, guarde o boleto e as mensagens e registre boletim de ocorrência."
+    },
+    {
+      "fala": "Salva pra quando precisar e segue o Teco. Amanhã tem mais."
+    }
+  ]
+}

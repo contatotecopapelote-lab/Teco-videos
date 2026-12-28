@@ -1,0 +1,72 @@
+{
+  "ep": 29,
+  "titulo": "5 SINAIS DE GOLPE",
+  "capa": [
+    "INGRESSO DE RÉVEILLON?",
+    "PODE SER GOLPE"
+  ],
+  "celular": [
+    "INGRESSO",
+    "ÚLTIMO LOTE",
+    "Pix agora!"
+  ],
+  "itens": [
+    "Preço abaixo do lote",
+    "Vendedor sem perfil",
+    "Só aceita Pix",
+    "Ingresso por print",
+    "Pressa: \"último\""
+  ],
+  "caiu_titulo": "CAIU? FAÇA ISSO:",
+  "caiu_passos": [
+    "Avise o banco e peça o MED",
+    "Guarde prints e conversas",
+    "Registre o B.O."
+  ],
+  "base_legal": "Estelionato: art. 171 do Código Penal",
+  "chaves": [
+    "réveillon",
+    "golpe",
+    "cinco",
+    "preço",
+    "perfil",
+    "pix",
+    "print",
+    "pressa",
+    "banco",
+    "MED",
+    "boletim",
+    "crime",
+    "salva",
+    "segue"
+  ],
+  "falas": [
+    {
+      "fala": "Comprou ingresso de festa de réveillon de alguém na internet? Antes de pagar, confere isso."
+    },
+    {
+      "fala": "São cinco sinais do ingresso falso. Salva esse vídeo."
+    },
+    {
+      "fala": "Um: preço abaixo do lote oficial. Ninguém vende festa disputada mais barato à toa."
+    },
+    {
+      "fala": "Dois: vendedor sem perfil, conta nova, sem foto e sem histórico."
+    },
+    {
+      "fala": "Três: só aceita Pix. Nada de cartão, nada de site oficial."
+    },
+    {
+      "fala": "Quatro: manda o ingresso só por print. Print pode ser vendido pra dez pessoas."
+    },
+    {
+      "fala": "Cinco: pressa. Último ingresso, fecha agora. Pressa é a arma do golpista."
+    },
+    {
+      "fala": "Caiu? Avise o banco e peça o MED, que é a devolução do Pix. Guarde os prints e registre boletim de ocorrência. Estelionato é crime."
+    },
+    {
+      "fala": "Salva pra quando precisar e segue o Teco. Amanhã tem mais."
+    }
+  ]
+}

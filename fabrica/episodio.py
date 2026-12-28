@@ -72,8 +72,11 @@ def legenda(c, palavras, t, chaves, y_base, cx=None):
     bloco = i // 3
     grupo = palavras[bloco * 3: bloco * 3 + 3]
     size = 84 if cx is None else 70
-    ws = [T.text_w(c, w, size) for w, _, _ in grupo]
     gap = 24
+    limite = 960 if cx is None else 640
+    while size > 40 and sum(T.text_w(c, w, size) + 32 for w, _, _ in grupo) + gap * (len(grupo) - 1) > limite:
+        size -= 2
+    ws = [T.text_w(c, w, size) for w, _, _ in grupo]
     cx = T.W / 2 if cx is None else cx
     x = cx - (sum(ws) + gap * (len(grupo) - 1)) / 2
     for k, ((w, a, b), ww) in enumerate(zip(grupo, ws)):
@@ -107,7 +110,7 @@ def cartao_item(c, i, item, t, a):
     c.arc(64, 60, 40, 0, 2 * math.pi)
     c.set_source_rgb(*T.ACC); c.fill()
     T.text(c, str(i + 1), 64, 82, 58, T.BG1)
-    size = 46 if len(item) < 20 else 38
+    size = T.fit(c, item, 46, 488)
     T.text(c, item, 128, 76, size, T.WHITE, anchor="l")
     c.restore()
 
@@ -134,7 +137,7 @@ def cena(c, t, ep, segs, tempos, palavras, chaves, roteiro):
         p = T.ease_out_back(T.prog(t, t_lista, t_lista + 0.4))
         c.save(); c.translate(T.W / 2, 250); c.scale(p, p)
         T.rrect(c, -430, -85, 860, 130, 22); c.set_source_rgb(*T.ACC); c.fill()
-        T.text(c, roteiro["titulo"], 0, 5, 72 if len(roteiro["titulo"]) < 18 else 60, T.BG1)
+        T.text(c, roteiro["titulo"], 0, 5, T.fit(c, roteiro["titulo"], 72, 800), T.BG1)
         c.restore()
         feitos = 0
         for k, item in enumerate(roteiro["itens"]):
@@ -153,15 +156,15 @@ def cena(c, t, ep, segs, tempos, palavras, chaves, roteiro):
         c.save()
         c.translate(70 - (1 - caiu) * 700, 480)
         T.rrect(c, 0, 0, 660, 560, 30); c.set_source_rgb(*T.RED); c.fill()
-        T.text(c, roteiro["caiu_titulo"], 330, 90, 56, T.WHITE)
+        T.text(c, roteiro["caiu_titulo"], 330, 90, T.fit(c, roteiro["caiu_titulo"], 56, 600), T.WHITE)
         for k, linha in enumerate(roteiro["caiu_passos"]):
             a = tempos[i_lista + n_itens][0] + 0.6 + k * 0.9
             if t >= a:
                 pp = T.ease_out(T.prog(t, a, a + 0.3))
                 c.save(); c.translate(0, (1 - pp) * 30)
-                T.text(c, f"{k + 1}. {linha}", 50, 190 + k * 95, 44, T.WHITE, anchor="l")
+                T.text(c, f"{k + 1}. {linha}", 50, 190 + k * 95, T.fit(c, f"{k + 1}. {linha}", 44, 570), T.WHITE, anchor="l")
                 c.restore()
-        T.text(c, roteiro["base_legal"], 330, 515, 26, (1, 0.92, 0.92))
+        T.text(c, roteiro["base_legal"], 330, 515, T.fit(c, roteiro["base_legal"], 26, 600), (1, 0.92, 0.92))
         c.restore()
     # chamada final
     if t >= t_cta:

@@ -1,0 +1,71 @@
+{
+  "ep": 34,
+  "titulo": "LISTA DE MATERIAL",
+  "capa": [
+    "LISTA DE MATERIAL?",
+    "TEM ITEM PROIBIDO"
+  ],
+  "celular": [
+    "ESCOLA",
+    "lista 2027",
+    "papel A4: 2"
+  ],
+  "itens": [
+    "Papel higiênico",
+    "Material de limpeza",
+    "Resma de papel A4",
+    "Copo descartável",
+    "Giz e pincel do professor"
+  ],
+  "caiu_titulo": "ESCOLA EXIGIU?",
+  "caiu_passos": [
+    "Peça a justificativa por escrito",
+    "Fale com a direção",
+    "Reclame no Procon"
+  ],
+  "base_legal": "Lei 9.870/99, art. 1º, §7º (Lei 12.886/2013)",
+  "chaves": [
+    "escola",
+    "material",
+    "proibido",
+    "cinco",
+    "higiênico",
+    "limpeza",
+    "papel",
+    "copo",
+    "professor",
+    "coletivo",
+    "procon",
+    "salva",
+    "segue"
+  ],
+  "falas": [
+    {
+      "fala": "Chegou a lista de material da escola? Tem item que a escola particular não pode exigir."
+    },
+    {
+      "fala": "É material de uso coletivo, que a lei proíbe cobrar à parte. Cinco exemplos. Salva esse vídeo."
+    },
+    {
+      "fala": "Um: papel higiênico."
+    },
+    {
+      "fala": "Dois: material de limpeza, como detergente e álcool."
+    },
+    {
+      "fala": "Três: resma de papel A4 pra secretaria e pra impressões da escola."
+    },
+    {
+      "fala": "Quatro: copo descartável e outros itens de uso de todos."
+    },
+    {
+      "fala": "Cinco: giz, pincel e material de uso do professor. Isso já está na mensalidade."
+    },
+    {
+      "fala": "A escola exigiu? Peça a justificativa por escrito, fale com a direção e, se não resolver, reclame no Procon."
+    },
+    {
+      "fala": "Salva pra quando precisar e segue o Teco. Amanhã tem mais."
+    }
+  ]
+}

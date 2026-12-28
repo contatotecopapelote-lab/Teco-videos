@@ -284,6 +284,12 @@ def labels(c):
     text(c, f"EP. {EP}", W - 160, 110, 38, WHITE)
 
 
+def fit(c, s, size, maxw, minimo=14):
+    while size > minimo and text_w(c, s, size) > maxw:
+        size -= 2
+    return size
+
+
 PHONE = ("PIX", "RECEBIDO!", "toque p/ sacar")
 
 
@@ -305,12 +311,12 @@ def phone(c, x, y, s, t, alpha):
     c.set_source_rgb(*RED)
     c.fill()
     l1, l2, l3 = PHONE
-    text(c, l1, 0, -95, 46 if len(l1) <= 6 else 30, WHITE)
-    text(c, l2, 0, -52, 26, WHITE)
+    text(c, l1, 0, -95, fit(c, l1, 46, 168), WHITE)
+    text(c, l2, 0, -52, fit(c, l2, 26, 168), WHITE)
     rrect(c, -92, 20, 184, 60, 14)
     c.set_source_rgb(0.20, 0.45, 0.95)
     c.fill()
-    text(c, l3, 0, 60, 24, WHITE)
+    text(c, l3, 0, 60, fit(c, l3, 24, 168), WHITE)
     c.pop_group_to_source()
     c.paint_with_alpha(alpha)
     c.restore()

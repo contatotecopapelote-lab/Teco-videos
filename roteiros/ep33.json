@@ -1,0 +1,72 @@
+{
+  "ep": 33,
+  "titulo": "5 SINAIS DE GOLPE",
+  "capa": [
+    "EMPRÉSTIMO COM TAXA?",
+    "É GOLPE"
+  ],
+  "celular": [
+    "CRÉDITO",
+    "APROVADO!",
+    "pague a taxa"
+  ],
+  "itens": [
+    "Pede taxa antes",
+    "Aprovado sem análise",
+    "Juros baixos demais",
+    "Contato só no WhatsApp",
+    "Pix pra pessoa física"
+  ],
+  "caiu_titulo": "CAIU? FAÇA ISSO:",
+  "caiu_passos": [
+    "Avise o banco e peça o MED",
+    "Guarde prints e conversas",
+    "Registre o B.O."
+  ],
+  "base_legal": "Estelionato: art. 171 do Código Penal",
+  "chaves": [
+    "empréstimo",
+    "taxa",
+    "golpe",
+    "cinco",
+    "antes",
+    "aprovado",
+    "juros",
+    "whatsapp",
+    "pix",
+    "banco",
+    "MED",
+    "boletim",
+    "salva",
+    "segue"
+  ],
+  "falas": [
+    {
+      "fala": "Te ofereceram empréstimo aprovado, mas pediram uma taxa antes de liberar o dinheiro? Para tudo."
+    },
+    {
+      "fala": "Isso é golpe. E são cinco sinais que entregam. Salva esse vídeo."
+    },
+    {
+      "fala": "Um: pede taxa antes. Seguro, cadastro, liberação. Empresa séria desconta da parcela, não cobra antes."
+    },
+    {
+      "fala": "Dois: aprovado sem análise, mesmo com nome sujo. Promessa fácil demais."
+    },
+    {
+      "fala": "Três: juros baixos demais, bem abaixo dos bancos."
+    },
+    {
+      "fala": "Quatro: contato só pelo WhatsApp, sem site, sem endereço, sem CNPJ que você consiga conferir."
+    },
+    {
+      "fala": "Cinco: pede o Pix pra uma pessoa física. Empresa recebe no nome da empresa."
+    },
+    {
+      "fala": "Caiu? Avise o banco e peça o MED, que é a devolução do Pix. Guarde os prints e registre boletim de ocorrência."
+    },
+    {
+      "fala": "Salva pra quando precisar e segue o Teco. Amanhã tem mais."
+    }
+  ]
+}
