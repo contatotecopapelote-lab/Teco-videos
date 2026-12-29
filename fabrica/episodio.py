@@ -1,4 +1,4 @@
-"""Gera um episódio completo do Teco Papelote: narração (Kokoro, voz Alex) + animação 2.5D sincronizada.
+"""Gera um episódio completo do Teco Papelote: narração (Chatterbox, voz expressiva; Kokoro como alternativa) + animação 2.5D sincronizada.
 Uso: python3 episodio.py roteiro.json saida.mp4
 """
 import json, math, subprocess, sys, wave, os, tempfile
@@ -6,20 +6,91 @@ import cairocffi as cairo
 import teco_teste as T
 
 VOZ_DIR = os.environ.get("TECO_VOZ_DIR", "/home/claude/voz2")
-VOZ = "pm_alex"   # Kokoro, voz escolhida pelo João em 27/12/2026
+MOTOR = os.environ.get("TECO_MOTOR", "chatterbox")  # "chatterbox" (voz expressiva, escolhida em 28/12/2026) ou "kokoro"
+VOZ = "pm_alex"   # só para o motor kokoro
 VELOCIDADE = 1.1
+EXAGERO = 0.8     # chatterbox: entonação
+CFG = 0.5         # chatterbox: ritmo
 PAUSA = 0.28  # segundos entre falas
 _kokoro = None
+_cb = None
+
+
+def _frases(texto):
+    import re
+    partes = [p.strip() for p in re.split(r"(?<=[.!?:])\s+", texto) if p.strip()]
+    juntas, buf = [], ""
+    for p in partes:  # junta frases muito curtas
+        buf = f"{buf} {p}".strip()
+        if len(buf) >= 25:
+            juntas.append(buf); buf = ""
+    if buf:
+        if juntas: juntas[-1] += " " + buf
+        else: juntas.append(buf)
+    return juntas
+
+
+_whisper = None
+
+
+def _norm(t):
+    import re, unicodedata
+    t = unicodedata.normalize("NFKD", t.lower())
+    t = "".join(ch for ch in t if not unicodedata.combining(ch))
+    return re.findall(r"[a-z0-9]+", t)
+
+
+def _nota(frase, audio, sr):
+    """0 a 1: quanto o áudio bate com o texto (Whisper) e se não sobra fala inventada."""
+    global _whisper
+    import difflib, numpy as np, librosa
+    from faster_whisper import WhisperModel
+    if _whisper is None:
+        _whisper = WhisperModel("small", device="cpu", compute_type="int8")
+    a16 = librosa.resample(audio.astype(np.float32), orig_sr=sr, target_sr=16000)
+    ouvido = " ".join(s.text for s in _whisper.transcribe(a16, language="pt", beam_size=1)[0])
+    esperado, ouv = _norm(frase), _norm(ouvido)
+    if not esperado or not ouv:
+        return 0.0
+    r = difflib.SequenceMatcher(None, esperado, ouv).ratio()
+    dur_esperada = max(1.2, len(frase) / 13.0)
+    if len(audio) / sr > 1.8 * dur_esperada + 0.8:  # fala sobrando no fim
+        r *= 0.5
+    return r
 
 
 def tts(texto, wav_out):
-    global _kokoro
+    global _kokoro, _cb
     import soundfile as sf
-    from kokoro_onnx import Kokoro
-    if _kokoro is None:
-        _kokoro = Kokoro(os.path.join(VOZ_DIR, "kokoro-v1.0.onnx"), os.path.join(VOZ_DIR, "voices-v1.0.bin"))
-    audio, sr = _kokoro.create(texto, voice=VOZ, speed=VELOCIDADE, lang="pt-br")
-    sf.write(wav_out, audio, sr, subtype="PCM_16")
+    if MOTOR == "kokoro":
+        from kokoro_onnx import Kokoro
+        if _kokoro is None:
+            _kokoro = Kokoro(os.path.join(VOZ_DIR, "kokoro-v1.0.onnx"), os.path.join(VOZ_DIR, "voices-v1.0.bin"))
+        audio, sr = _kokoro.create(texto, voice=VOZ, speed=VELOCIDADE, lang="pt-br")
+        sf.write(wav_out, audio, sr, subtype="PCM_16")
+        return
+    import numpy as np, torch
+    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+    if _cb is None:
+        _cb = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+    pedacos = []
+    for k, frase in enumerate(_frases(texto)):
+        melhor, nota_melhor = None, -1.0
+        for tentativa in range(6):  # gera, confere com o Whisper e repete se sair errado
+            torch.manual_seed(7 + k + 101 * tentativa)
+            w = _cb.generate(frase, language_id="pt", exaggeration=EXAGERO, cfg_weight=CFG)
+            a = w.squeeze(0).numpy()
+            idx = np.where(np.abs(a) > 0.01)[0]  # corta silêncio das pontas
+            if len(idx):
+                a = a[max(0, idx[0] - 600): idx[-1] + 1200]
+            nota = _nota(frase, a, _cb.sr)
+            if nota > nota_melhor:
+                melhor, nota_melhor = a, nota
+            if nota >= 0.7:
+                break
+        print(f"  voz {nota_melhor:.2f} | {frase}", flush=True)
+        pedacos += [melhor, np.zeros(int(_cb.sr * 0.12), dtype=melhor.dtype)]
+    sf.write(wav_out, np.concatenate(pedacos[:-1]), _cb.sr, subtype="PCM_16")
 
 
 def montar_audio(segmentos, pasta):
