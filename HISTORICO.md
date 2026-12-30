@@ -26,3 +26,4 @@ Episódios sem tema aqui: ver os títulos nos dados de análise do Metricool.
 | 33 | 02/01/2027 | Empréstimo com taxa antecipada | refação do Ep7 |
 | 34 | 03/01/2027 | Itens proibidos na lista de material | |
 | 35 | 30/12/2026 | Golpe do falso advogado | Formato cinema (Flow/Veo), sem o Teco; postado no lugar do Ep30, que foi para 04/01/2027; ver fabrica/cinema/PADRAO.md |
+| 41 | 31/12/2026 | Golpe do falso número novo | Formato cinema (Flow/Veo), grupo 1; entrou no lugar do Ep31, que virou rascunho |

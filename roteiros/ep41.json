@@ -1,0 +1,771 @@
+{
+  "ep": 41,
+  "titulo": "GOLPE DO FALSO NÚMERO NOVO",
+  "formato": "cinema",
+  "data": "2026-12-31 17:56",
+  "clipes_dir": "/home/claude/falso-adv/ep41",
+  "saida": "Golpe do falso numero novo.mp4",
+  "video": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "duracao_clipe": 8,
+    "crf_clipes": 16,
+    "preset": "veryfast",
+    "crf_final": 18,
+    "audio_kbps": 192,
+    "audio_hz": 48000,
+    "loudnorm": {
+      "I": -14,
+      "TP": -1.5,
+      "LRA": 11
+    }
+  },
+  "cores": {
+    "amarelo": [
+      255,
+      198,
+      30
+    ],
+    "vermelho": [
+      229,
+      57,
+      53
+    ],
+    "branco": [
+      255,
+      255,
+      255
+    ]
+  },
+  "fonte": "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf",
+  "estilo_veo": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles.",
+  "cenas": [
+    {
+      "n": 1,
+      "arquivo": "c1.mp4",
+      "duracao": 8,
+      "descricao": "Dona Célia no sofá floral lê no celular a mensagem do 'número novo', preocupada.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. A 64-year-old Brazilian grandmother sits on a floral sofa in a cozy living room lit by warm golden afternoon light, reading a message on her smartphone puzzled and a little worried. The phone screen faces away or is blurred, with no readable text. Use the DONA CELIA reference photo. She murmurs to herself in Brazilian Portuguese: \"O Lucas mudou de número? E quer mil e quinhentos hoje... depois me explica?\""
+    },
+    {
+      "n": 2,
+      "arquivo": "c2.mp4",
+      "duracao": 8,
+      "descricao": "Golpista no quarto escuro azul, digitando, fala baixo.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. A scammer sits in a dark room lit by cold blue light, typing quickly on a phone, several out-of-focus monitors behind him showing no readable text. He speaks in a low, hurried voice. Use the SCAMMER reference photo. He says quietly in Brazilian Portuguese: \"Ela respondeu. Pede logo o Pix, antes que ela ligue pro número antigo.\""
+    },
+    {
+      "n": 3,
+      "arquivo": "c3.mp4",
+      "duracao": 8,
+      "descricao": "Dona Célia com o dedo no botão de enviar, para e decide ligar para o número antigo.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. In the same golden living room, the grandmother's finger hovers over her phone about to send a payment; she stops, frowns, and decides. Phone screen shows no readable text. Use the DONA CELIA reference photo. She says firmly in Brazilian Portuguese: \"Espera. Antes, vou ligar pro número antigo do Lucas.\""
+    },
+    {
+      "n": 4,
+      "arquivo": "c4.mp4",
+      "duracao": 8,
+      "descricao": "Lucas atende no viva-voz; Dona Célia segura o celular (tela sem texto).",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. The grandmother holds her phone on speaker in the golden living room; split moment shows her grandson answering the call from his room, alarmed. Phone screens show no readable text. Use the DONA CELIA reference photo and the LUCAS reference photo. The grandson says in Brazilian Portuguese: \"Vó, eu não troquei de número. Não manda nada, é golpe!\""
+    },
+    {
+      "n": 5,
+      "arquivo": "c5.mp4",
+      "duracao": 8,
+      "descricao": "Advogada no escritório explica a lei para a câmera.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. A confident Brazilian female lawyer in her office, bookshelves softly blurred behind her, speaks directly to camera in a calm, clear explanatory tone. Any monitor or document is blurred, with no readable text. Use the LAWYER reference photo. She says in Brazilian Portuguese: \"Fingir ser parente pra pedir Pix é fraude eletrônica. Pode pegar de quatro a oito anos.\""
+    },
+    {
+      "n": 6,
+      "arquivo": "c6.mp4",
+      "duracao": 8,
+      "descricao": "Advogada conta nos dedos o que fazer.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. The same female lawyer in her office counts the steps on her fingers, one by one, speaking warmly to camera. No readable text anywhere. Use the LAWYER reference photo. She says in Brazilian Portuguese: \"Ligue pro número antigo. Faça uma pergunta que só ele sabe. Já pagou? Avise o banco na hora.\""
+    },
+    {
+      "n": 7,
+      "arquivo": "c7.mp4",
+      "duracao": 8,
+      "descricao": "Dona Célia e Lucas no sofá; ela olha para a câmera e diz a frase final.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. Grandmother and grandson sit together on the floral sofa in warm sunset light; she turns and looks straight into the camera with a gentle, firm smile. Use the DONA CELIA reference photo and the LUCAS reference photo. She says in Brazilian Portuguese: \"Número novo pedindo Pix? Liga antes. Manda esse vídeo pra quem você ama.\""
+    }
+  ],
+  "personagens": [
+    {
+      "nome": "Dona Célia",
+      "papel": "vítima, 64 anos",
+      "ref": "roteiros/ep35_refs/ref_celia.jpg"
+    },
+    {
+      "nome": "Lucas",
+      "papel": "neto, 24 anos",
+      "ref": "roteiros/ep35_refs/ref_lucas.jpg"
+    },
+    {
+      "nome": "Dra. Helena Saraiva",
+      "papel": "advogada (nome não aparece no vídeo)",
+      "ref": "roteiros/ep35_refs/ref_marina.jpg"
+    },
+    {
+      "nome": "Golpista",
+      "papel": "golpista (aparece na tela como \"Lucas (número novo)\")",
+      "ref": "roteiros/ep35_refs/ref_ricardo.jpg"
+    }
+  ],
+  "falas": [
+    {
+      "cena": 1,
+      "quem": "Dona Célia",
+      "texto": "O Lucas mudou de número? E quer mil e quinhentos hoje... depois me explica?",
+      "inicio": 0.0,
+      "fim": 7.1,
+      "obs": "fala original falhou 3x no áudio do Flow; reescrita como Dona Célia murmurando a mensagem"
+    },
+    {
+      "cena": 2,
+      "quem": "Golpista",
+      "texto": "Ela respondeu.",
+      "inicio": 0.0,
+      "fim": 0.82
+    },
+    {
+      "cena": 2,
+      "quem": "Golpista",
+      "texto": "Pede logo o Pix, antes que ela ligue pro número antigo.",
+      "inicio": 4.34,
+      "fim": 7.56,
+      "obs": "\"logo\" acrescentado na 2ª tentativa (1ª falhou no áudio)"
+    },
+    {
+      "cena": 3,
+      "quem": "Dona Célia",
+      "texto": "Espera.",
+      "inicio": 0.0,
+      "fim": 1.26
+    },
+    {
+      "cena": 3,
+      "quem": "Dona Célia",
+      "texto": "Antes, vou ligar pro número antigo do Lucas.",
+      "inicio": 3.62,
+      "fim": 6.7
+    },
+    {
+      "cena": 4,
+      "quem": "Lucas",
+      "texto": "Alô?",
+      "inicio": 0.0,
+      "fim": 0.52,
+      "obs": "Veo acrescentou; quem fala não conferido"
+    },
+    {
+      "cena": 4,
+      "quem": "Lucas",
+      "texto": "Vó, eu não troquei de número. Não manda nada, é golpe!",
+      "inicio": 3.2,
+      "fim": 7.46
+    },
+    {
+      "cena": 5,
+      "quem": "Dra. Helena Saraiva",
+      "texto": "Fingir ser parente pra pedir Pix é fraude eletrônica. Pode pegar de quatro a oito anos.",
+      "inicio": 0.0,
+      "fim": 7.32
+    },
+    {
+      "cena": 6,
+      "quem": "Dra. Helena Saraiva",
+      "texto": "Ligue pro número antigo. Faça uma pergunta que só ele sabe. Já pagou? Avise o banco na hora.",
+      "inicio": 0.0,
+      "fim": 7.54
+    },
+    {
+      "cena": 7,
+      "quem": "Dona Célia",
+      "texto": "Número novo pedindo Pix? Liga antes. Manda esse vídeo pra quem você ama.",
+      "inicio": 0.0,
+      "fim": 7.08
+    }
+  ],
+  "legenda_estilo": {
+    "tamanho": 78,
+    "peso": 900,
+    "y": 1180,
+    "largura_max": 880,
+    "passo_reducao": 4,
+    "espaco_linhas": 16,
+    "contorno": 9,
+    "cor_contorno": [
+      0,
+      0,
+      0
+    ]
+  },
+  "legendas": [
+    {
+      "clipe": 1,
+      "inicio": 1.45,
+      "fim": 2.7,
+      "linhas": [
+        {
+          "texto": "O LUCAS MUDOU",
+          "cor": "branco"
+        },
+        {
+          "texto": "DE NÚMERO?",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 1,
+      "inicio": 3.7,
+      "fim": 5.4,
+      "linhas": [
+        {
+          "texto": "E QUER",
+          "cor": "branco"
+        },
+        {
+          "texto": "R$ 1.500",
+          "cor": "vermelho"
+        },
+        {
+          "texto": "HOJE...",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 1,
+      "inicio": 5.7,
+      "fim": 7.5,
+      "linhas": [
+        {
+          "texto": "DEPOIS ME",
+          "cor": "branco"
+        },
+        {
+          "texto": "EXPLICA?",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 2,
+      "inicio": 0.0,
+      "fim": 1.4,
+      "linhas": [
+        {
+          "texto": "ELA",
+          "cor": "branco"
+        },
+        {
+          "texto": "RESPONDEU.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 2,
+      "inicio": 4.3,
+      "fim": 5.5,
+      "linhas": [
+        {
+          "texto": "PEDE LOGO",
+          "cor": "branco"
+        },
+        {
+          "texto": "O PIX",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 2,
+      "inicio": 5.5,
+      "fim": 6.5,
+      "linhas": [
+        {
+          "texto": "ANTES QUE",
+          "cor": "branco"
+        },
+        {
+          "texto": "ELA LIGUE",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 2,
+      "inicio": 6.5,
+      "fim": 7.9,
+      "linhas": [
+        {
+          "texto": "PRO NÚMERO",
+          "cor": "branco"
+        },
+        {
+          "texto": "ANTIGO.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 3,
+      "inicio": 0.3,
+      "fim": 1.6,
+      "linhas": [
+        {
+          "texto": "ESPERA.",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 3,
+      "inicio": 3.6,
+      "fim": 5.2,
+      "linhas": [
+        {
+          "texto": "ANTES,",
+          "cor": "branco"
+        },
+        {
+          "texto": "VOU LIGAR",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 3,
+      "inicio": 5.2,
+      "fim": 7.0,
+      "linhas": [
+        {
+          "texto": "PRO NÚMERO",
+          "cor": "branco"
+        },
+        {
+          "texto": "ANTIGO",
+          "cor": "amarelo"
+        },
+        {
+          "texto": "DO LUCAS.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 4,
+      "inicio": 0.0,
+      "fim": 0.9,
+      "linhas": [
+        {
+          "texto": "ALÔ?",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 4,
+      "inicio": 3.2,
+      "fim": 4.0,
+      "linhas": [
+        {
+          "texto": "VÓ,",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 4,
+      "inicio": 4.0,
+      "fim": 5.5,
+      "linhas": [
+        {
+          "texto": "EU NÃO",
+          "cor": "branco"
+        },
+        {
+          "texto": "TROQUEI DE",
+          "cor": "branco"
+        },
+        {
+          "texto": "NÚMERO.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 4,
+      "inicio": 5.9,
+      "fim": 6.95,
+      "linhas": [
+        {
+          "texto": "NÃO MANDA",
+          "cor": "vermelho"
+        },
+        {
+          "texto": "NADA,",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 4,
+      "inicio": 6.95,
+      "fim": 7.9,
+      "linhas": [
+        {
+          "texto": "É GOLPE!",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 5,
+      "inicio": 0.2,
+      "fim": 1.9,
+      "linhas": [
+        {
+          "texto": "FINGIR SER",
+          "cor": "branco"
+        },
+        {
+          "texto": "PARENTE",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 5,
+      "inicio": 1.9,
+      "fim": 2.9,
+      "linhas": [
+        {
+          "texto": "PRA PEDIR",
+          "cor": "branco"
+        },
+        {
+          "texto": "PIX",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 5,
+      "inicio": 2.9,
+      "fim": 4.6,
+      "linhas": [
+        {
+          "texto": "É FRAUDE",
+          "cor": "amarelo"
+        },
+        {
+          "texto": "ELETRÔNICA.",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 5,
+      "inicio": 4.85,
+      "fim": 7.6,
+      "linhas": [
+        {
+          "texto": "PODE PEGAR",
+          "cor": "branco"
+        },
+        {
+          "texto": "4 A 8 ANOS.",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 6,
+      "inicio": 0.1,
+      "fim": 1.9,
+      "linhas": [
+        {
+          "texto": "LIGUE PRO",
+          "cor": "branco"
+        },
+        {
+          "texto": "NÚMERO",
+          "cor": "amarelo"
+        },
+        {
+          "texto": "ANTIGO.",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 6,
+      "inicio": 2.2,
+      "fim": 3.5,
+      "linhas": [
+        {
+          "texto": "FAÇA UMA",
+          "cor": "branco"
+        },
+        {
+          "texto": "PERGUNTA",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 6,
+      "inicio": 3.5,
+      "fim": 4.8,
+      "linhas": [
+        {
+          "texto": "QUE SÓ",
+          "cor": "branco"
+        },
+        {
+          "texto": "ELE SABE.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 6,
+      "inicio": 5.0,
+      "fim": 6.2,
+      "linhas": [
+        {
+          "texto": "JÁ",
+          "cor": "branco"
+        },
+        {
+          "texto": "PAGOU?",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 6,
+      "inicio": 6.4,
+      "fim": 7.9,
+      "linhas": [
+        {
+          "texto": "AVISE O",
+          "cor": "branco"
+        },
+        {
+          "texto": "BANCO",
+          "cor": "amarelo"
+        },
+        {
+          "texto": "NA HORA.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 7,
+      "inicio": 0.3,
+      "fim": 1.5,
+      "linhas": [
+        {
+          "texto": "NÚMERO",
+          "cor": "branco"
+        },
+        {
+          "texto": "NOVO",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 7,
+      "inicio": 1.5,
+      "fim": 2.8,
+      "linhas": [
+        {
+          "texto": "PEDINDO",
+          "cor": "branco"
+        },
+        {
+          "texto": "PIX?",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 7,
+      "inicio": 3.6,
+      "fim": 5.0,
+      "linhas": [
+        {
+          "texto": "LIGA",
+          "cor": "amarelo"
+        },
+        {
+          "texto": "ANTES.",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 7,
+      "inicio": 5.4,
+      "fim": 6.3,
+      "linhas": [
+        {
+          "texto": "MANDA ESSE",
+          "cor": "branco"
+        },
+        {
+          "texto": "VÍDEO",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 7,
+      "inicio": 6.3,
+      "fim": 7.9,
+      "linhas": [
+        {
+          "texto": "PRA QUEM",
+          "cor": "branco"
+        },
+        {
+          "texto": "VOCÊ AMA.",
+          "cor": "amarelo"
+        }
+      ]
+    }
+  ],
+  "tela_celular": {
+    "clipe": 1,
+    "duracao_insert": 1.4,
+    "zoom_por_quadro": 0.0012,
+    "escala_insert": [
+      2160,
+      3840
+    ],
+    "png": "tela_celular.png",
+    "fundo_quadro_s": 0.3,
+    "tamanho": [
+      720,
+      1280
+    ],
+    "hora_status": "9:41",
+    "contato": "Lucas (número novo)",
+    "status": "online",
+    "baloes": [
+      {
+        "linhas": [
+          {
+            "texto": "Oi vó, troquei de número!",
+            "negrito": false
+          },
+          {
+            "texto": "salva esse",
+            "negrito": true
+          }
+        ],
+        "hora": "10:14"
+      },
+      {
+        "linhas": [
+          {
+            "texto": "Preciso de um favor urgente",
+            "negrito": false
+          }
+        ],
+        "hora": "10:14"
+      },
+      {
+        "linhas": [
+          {
+            "texto": "Me manda R$ 1.500 hoje?",
+            "negrito": true
+          },
+          {
+            "texto": "Depois te explico",
+            "negrito": false
+          }
+        ],
+        "hora": "10:15"
+      },
+      {
+        "linhas": [
+          {
+            "texto": "Chave Pix aleatória:",
+            "negrito": false
+          },
+          {
+            "texto": "4c9e21b7-77aa-4f3d",
+            "negrito": true
+          }
+        ],
+        "hora": "10:15"
+      }
+    ],
+    "campo_texto": "Mensagem"
+  },
+  "correcoes_clipes": [],
+  "selo": {
+    "texto": "Art. 171, § 2º-A, CP (Lei 15.397/2026)",
+    "inicio": 32,
+    "fim": 48,
+    "tamanho": 34,
+    "peso": 700,
+    "x": 60,
+    "y": 1540,
+    "altura": 62,
+    "raio": 14,
+    "fundo": [
+      10,
+      20,
+      40,
+      200
+    ]
+  },
+  "cartao_final": {
+    "duracao": 2.5,
+    "fade_in": 0.3,
+    "fundo": [
+      12,
+      14,
+      22
+    ],
+    "y": 700,
+    "frases": [
+      {
+        "texto": "NÚMERO NOVO PEDINDO PIX?",
+        "tamanho": 56,
+        "cor": "branco"
+      },
+      {
+        "texto": "LIGA ANTES.",
+        "tamanho": 96,
+        "cor": "amarelo"
+      }
+    ],
+    "aviso_linhas": [
+      "Personagens e nomes fictícios.",
+      "Conteúdo informativo, não é orientação",
+      "para caso concreto.",
+      "Vídeo feito com IA."
+    ],
+    "aviso_tamanho": 40,
+    "aviso_peso": 500,
+    "aviso_cor": [
+      200,
+      205,
+      215
+    ],
+    "aviso_passo": 58
+  },
+  "aviso_final": "Personagens e nomes fictícios. Conteúdo informativo, não é orientação para caso concreto. Vídeo feito com IA.",
+  "base_legal": "Art. 171, § 2º-A, do Código Penal, com redação da Lei 15.397/2026 (reclusão de 4 a 8 anos e multa; fraude com informação obtida por contato telefônico, rede social ou meio análogo), conferido em planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm em 30/12/2026."
+}
