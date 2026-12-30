@@ -20,8 +20,9 @@ Episódios sem tema aqui: ver os títulos nos dados de análise do Metricool.
 | 27 | 27/12/2026 | Salário mínimo R$ 1.743 | último feito pelo Muse |
 | 28 | 28/12/2026 | Golpe do falso aluguel no réveillon | 1º pelo Metricool |
 | 29 | 29/12/2026 | Ingresso falso de réveillon | |
-| 30 | 30/12/2026 | Cobrança indevida em dobro | |
+| 30 | 04/01/2027 | Cobrança indevida em dobro | |
 | 31 | 31/12/2026 | 10% e couvert no restaurante | |
 | 32 | 01/01/2027 | Boleto falso de IPVA | |
 | 33 | 02/01/2027 | Empréstimo com taxa antecipada | refação do Ep7 |
 | 34 | 03/01/2027 | Itens proibidos na lista de material | |
+| 35 | 30/12/2026 | Golpe do falso advogado | Formato cinema (Flow/Veo), sem o Teco; postado no lugar do Ep30, que foi para 04/01/2027; ver fabrica/cinema/PADRAO.md |

@@ -1,0 +1,857 @@
+{
+  "ep": 35,
+  "titulo": "GOLPE DO FALSO ADVOGADO",
+  "formato": "cinema",
+  "data": "2026-12-30 17:56",
+  "clipes_dir": "/home/claude/falso-adv/v2",
+  "saida": "Golpe do falso advogado.mp4",
+  "video": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "duracao_clipe": 8,
+    "crf_clipes": 16,
+    "preset": "veryfast",
+    "crf_final": 18,
+    "audio_kbps": 192,
+    "audio_hz": 48000,
+    "loudnorm": {
+      "I": -14,
+      "TP": -1.5,
+      "LRA": 11
+    }
+  },
+  "cores": {
+    "amarelo": [
+      255,
+      198,
+      30
+    ],
+    "vermelho": [
+      229,
+      57,
+      53
+    ],
+    "branco": [
+      255,
+      255,
+      255
+    ]
+  },
+  "fonte": "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf",
+  "estilo_veo": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles.",
+  "cenas": [
+    {
+      "n": 1,
+      "arquivo": "c1.mp4",
+      "duracao": 8,
+      "descricao": "Dona Célia lê a mensagem no celular e se emociona, sala com sofá floral, luz dourada.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. A 64-year-old Brazilian grandmother sits on a floral sofa in a cozy living room lit by warm golden afternoon light, reading a message on her smartphone; her eyes fill with hopeful emotion. The phone screen faces away or is blurred, with no readable text. Use the Dona Célia reference photo. A man's voice on the phone says in Brazilian Portuguese: \"Seu processo saiu, Dona Célia. Quarenta e oito mil. Só falta o Pix das custas.\""
+    },
+    {
+      "n": 2,
+      "arquivo": "c2.mp4",
+      "duracao": 8,
+      "descricao": "Golpista no quarto escuro azul com monitores desfocados, falando ao telefone.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. A scammer in his forties sits in a dark room lit by cold blue light, several out-of-focus monitors behind him showing no readable text, speaking into a phone with a fake friendly, urgent tone. Use the Dr. Valdomiro reference photo. He says in Brazilian Portuguese: \"Tem que ser hoje, senhora. O alvará vence às cinco. Dois mil e trezentos nessa chave.\""
+    },
+    {
+      "n": 3,
+      "arquivo": "c3.mp4",
+      "duracao": 8,
+      "descricao": "Lucas, o neto, impede o Pix cobrindo o celular da avó.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. In the same golden living room, a 24-year-old Brazilian grandson rushes in and covers his grandmother's phone screen with his hand just before she sends a payment; she looks up, confused. Phone screen shows no readable text. Use the Lucas reference photo and the Dona Célia reference photo. He says in Brazilian Portuguese: \"Vó, para! Desde quando advogado pede Pix pra liberar processo?\" She answers: \"Como assim?\""
+    },
+    {
+      "n": 4,
+      "arquivo": "c4.mp4",
+      "duracao": 8,
+      "descricao": "Ligação no viva-voz com a advogada verdadeira; alívio na sala.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. Grandmother and grandson sit together holding a phone on speaker between them; the voice of their real lawyer comes through and relief washes over their faces. Phone screen shows no readable text. Use the Dona Célia reference photo and the Lucas reference photo. A calm female voice on speakerphone says in Brazilian Portuguese: \"Dona Célia, não fui eu. Não pague nada. Esse número não é do escritório.\""
+    },
+    {
+      "n": 5,
+      "arquivo": "c5.mp4",
+      "duracao": 8,
+      "descricao": "Advogada no escritório explica a lei para a câmera.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. A confident Brazilian female lawyer in her office, bookshelves softly blurred behind her, speaks directly to camera in a calm, clear explanatory tone. Any monitor or document is blurred, with no readable text. Use the Dra. Helena Saraiva reference photo. She says in Brazilian Portuguese: \"Dinheiro de processo sai por alvará. Quem cobra Pix pra liberar comete fraude eletrônica. Pode pegar de quatro a oito anos.\""
+    },
+    {
+      "n": 6,
+      "arquivo": "c6.mp4",
+      "duracao": 8,
+      "descricao": "Advogada conta nos dedos o que fazer se já pagou.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. The same female lawyer in her office counts the steps on her fingers, one by one, speaking warmly to camera. No readable text anywhere. Use the Dra. Helena Saraiva reference photo. She says in Brazilian Portuguese: \"Já pagou? Ligue pro banco na hora e peça a devolução do Pix. Registre a ocorrência e avise seu advogado.\""
+    },
+    {
+      "n": 7,
+      "arquivo": "c7.mp4",
+      "duracao": 8,
+      "descricao": "Abraço da avó com o neto e frase final ao pôr do sol.",
+      "prompt": "Cinematic photorealistic 3D animation, high-budget animated film look, natural anatomy and facial expressions, detailed skin and fabric textures, shallow depth of field, soft volumetric light, vertical 9:16, 30 fps. Brazilian Portuguese dialogue with accurate lip sync. No on-screen text, no subtitles. Grandmother and grandson share a warm hug by a window at sunset, orange light filling the room, then turn gently toward camera. Use the Dona Célia reference photo and the Lucas reference photo. One of them says in Brazilian Portuguese: \"Advogado de verdade não pede Pix. Manda esse vídeo pra quem você ama.\""
+    }
+  ],
+  "personagens": [
+    {
+      "nome": "Dona Célia",
+      "papel": "vítima, 64 anos",
+      "ref": "roteiros/ep35_refs/ref_celia.jpg"
+    },
+    {
+      "nome": "Lucas",
+      "papel": "neto, 24 anos",
+      "ref": "roteiros/ep35_refs/ref_lucas.jpg"
+    },
+    {
+      "nome": "Dra. Helena Saraiva",
+      "papel": "advogada verdadeira (nome não aparece no vídeo)",
+      "ref": "roteiros/ep35_refs/ref_marina.jpg"
+    },
+    {
+      "nome": "Dr. Valdomiro",
+      "papel": "golpista (aparece na tela como \"Dr. Valdomiro Advocacia\")",
+      "ref": "roteiros/ep35_refs/ref_ricardo.jpg"
+    }
+  ],
+  "falas": [
+    {
+      "cena": 1,
+      "quem": null,
+      "texto": "Seu processo saiu, Dona Célia. Quarenta e oito mil. Só falta o Pix das custas.",
+      "inicio": 0.0,
+      "fim": 7.4,
+      "obs": "voz do golpista lida/ouvida no celular; quem fala não foi conferido"
+    },
+    {
+      "cena": 2,
+      "quem": "Dr. Valdomiro",
+      "texto": "Tem que ser hoje, senhora. O alvará vence às cinco. Dois mil e trezentos nessa chave.",
+      "inicio": 0.0,
+      "fim": 7.4
+    },
+    {
+      "cena": 3,
+      "quem": null,
+      "texto": "Para.",
+      "inicio": 0.0,
+      "fim": 0.32,
+      "obs": "quem fala não foi conferido"
+    },
+    {
+      "cena": 3,
+      "quem": "Lucas",
+      "texto": "Vó, para! Desde quando advogado pede Pix pra liberar processo?",
+      "inicio": 2.44,
+      "fim": 6.64
+    },
+    {
+      "cena": 3,
+      "quem": null,
+      "texto": "Como assim?",
+      "inicio": 7.04,
+      "fim": 7.62,
+      "obs": "provavelmente Dona Célia; não conferido"
+    },
+    {
+      "cena": 4,
+      "quem": "Dra. Helena Saraiva",
+      "texto": "Dona Célia, não fui eu. Não pague nada. Esse número não é do escritório.",
+      "inicio": 0.0,
+      "fim": 5.72
+    },
+    {
+      "cena": 5,
+      "quem": "Dra. Helena Saraiva",
+      "texto": "Dinheiro de processo sai por alvará. Quem cobra Pix pra liberar comete fraude eletrônica. Pode pegar de quatro a oito anos.",
+      "inicio": 0.0,
+      "fim": 7.5
+    },
+    {
+      "cena": 6,
+      "quem": "Dra. Helena Saraiva",
+      "texto": "Já pagou? Ligue pro banco na hora e peça a devolução do Pix. Registre a ocorrência e avise seu advogado.",
+      "inicio": 0.0,
+      "fim": 7.66
+    },
+    {
+      "cena": 7,
+      "quem": null,
+      "texto": "Advogado de verdade não pede Pix. Manda esse vídeo pra quem você ama.",
+      "inicio": 0.0,
+      "fim": 7.3,
+      "obs": "quem fala não foi conferido"
+    }
+  ],
+  "legenda_estilo": {
+    "tamanho": 78,
+    "peso": 900,
+    "y": 1180,
+    "largura_max": 880,
+    "passo_reducao": 4,
+    "espaco_linhas": 16,
+    "contorno": 9,
+    "cor_contorno": [
+      0,
+      0,
+      0
+    ]
+  },
+  "legendas": [
+    {
+      "clipe": 1,
+      "inicio": 0.0,
+      "fim": 1.35,
+      "linhas": [
+        {
+          "texto": "SEU",
+          "cor": "branco"
+        },
+        {
+          "texto": "PROCESSO",
+          "cor": "branco"
+        },
+        {
+          "texto": "SAIU,",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 1,
+      "inicio": 1.4,
+      "fim": 2.4,
+      "linhas": [
+        {
+          "texto": "DONA",
+          "cor": "branco"
+        },
+        {
+          "texto": "CÉLIA.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 1,
+      "inicio": 3.2,
+      "fim": 5.2,
+      "linhas": [
+        {
+          "texto": "R$ 48",
+          "cor": "amarelo"
+        },
+        {
+          "texto": "MIL.",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 1,
+      "inicio": 5.4,
+      "fim": 6.5,
+      "linhas": [
+        {
+          "texto": "SÓ FALTA",
+          "cor": "branco"
+        },
+        {
+          "texto": "O PIX",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 1,
+      "inicio": 6.5,
+      "fim": 7.9,
+      "linhas": [
+        {
+          "texto": "DAS",
+          "cor": "branco"
+        },
+        {
+          "texto": "CUSTAS.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 2,
+      "inicio": 0.0,
+      "fim": 1.4,
+      "linhas": [
+        {
+          "texto": "TEM QUE",
+          "cor": "branco"
+        },
+        {
+          "texto": "SER",
+          "cor": "branco"
+        },
+        {
+          "texto": "HOJE.",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 2,
+      "inicio": 2.85,
+      "fim": 4.6,
+      "linhas": [
+        {
+          "texto": "O ALVARÁ",
+          "cor": "branco"
+        },
+        {
+          "texto": "VENCE",
+          "cor": "branco"
+        },
+        {
+          "texto": "ÀS 5.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 2,
+      "inicio": 5.35,
+      "fim": 6.6,
+      "linhas": [
+        {
+          "texto": "R$ 2.300",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 2,
+      "inicio": 6.6,
+      "fim": 7.9,
+      "linhas": [
+        {
+          "texto": "NESSA",
+          "cor": "branco"
+        },
+        {
+          "texto": "CHAVE.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 3,
+      "inicio": 2.4,
+      "fim": 3.8,
+      "linhas": [
+        {
+          "texto": "VÓ,",
+          "cor": "branco"
+        },
+        {
+          "texto": "PARA!",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 3,
+      "inicio": 3.85,
+      "fim": 5.25,
+      "linhas": [
+        {
+          "texto": "DESDE",
+          "cor": "branco"
+        },
+        {
+          "texto": "QUANDO",
+          "cor": "branco"
+        },
+        {
+          "texto": "ADVOGADO",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 3,
+      "inicio": 5.25,
+      "fim": 6.7,
+      "linhas": [
+        {
+          "texto": "PEDE",
+          "cor": "branco"
+        },
+        {
+          "texto": "PIX",
+          "cor": "amarelo"
+        },
+        {
+          "texto": "PRA LIBERAR",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 3,
+      "inicio": 6.36,
+      "fim": 7.0,
+      "linhas": [
+        {
+          "texto": "PROCESSO?",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 3,
+      "inicio": 7.0,
+      "fim": 7.9,
+      "linhas": [
+        {
+          "texto": "COMO",
+          "cor": "branco"
+        },
+        {
+          "texto": "ASSIM?",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 4,
+      "inicio": 0.0,
+      "fim": 1.4,
+      "linhas": [
+        {
+          "texto": "DONA",
+          "cor": "branco"
+        },
+        {
+          "texto": "CÉLIA,",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 4,
+      "inicio": 1.45,
+      "fim": 2.6,
+      "linhas": [
+        {
+          "texto": "NÃO",
+          "cor": "branco"
+        },
+        {
+          "texto": "FUI EU.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 4,
+      "inicio": 2.75,
+      "fim": 4.0,
+      "linhas": [
+        {
+          "texto": "NÃO",
+          "cor": "vermelho"
+        },
+        {
+          "texto": "PAGUE",
+          "cor": "vermelho"
+        },
+        {
+          "texto": "NADA.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 4,
+      "inicio": 4.1,
+      "fim": 6.2,
+      "linhas": [
+        {
+          "texto": "ESSE NÚMERO",
+          "cor": "branco"
+        },
+        {
+          "texto": "NÃO É DO",
+          "cor": "branco"
+        },
+        {
+          "texto": "ESCRITÓRIO.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 5,
+      "inicio": 0.0,
+      "fim": 2.2,
+      "linhas": [
+        {
+          "texto": "DINHEIRO DE",
+          "cor": "branco"
+        },
+        {
+          "texto": "PROCESSO SAI",
+          "cor": "branco"
+        },
+        {
+          "texto": "POR ALVARÁ.",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 5,
+      "inicio": 2.25,
+      "fim": 4.2,
+      "linhas": [
+        {
+          "texto": "COBRAR PIX",
+          "cor": "branco"
+        },
+        {
+          "texto": "PRA LIBERAR",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 5,
+      "inicio": 4.2,
+      "fim": 5.65,
+      "linhas": [
+        {
+          "texto": "É FRAUDE",
+          "cor": "amarelo"
+        },
+        {
+          "texto": "ELETRÔNICA.",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 5,
+      "inicio": 5.7,
+      "fim": 7.9,
+      "linhas": [
+        {
+          "texto": "PODE PEGAR",
+          "cor": "branco"
+        },
+        {
+          "texto": "4 A 8 ANOS.",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 6,
+      "inicio": 0.0,
+      "fim": 1.5,
+      "linhas": [
+        {
+          "texto": "JÁ",
+          "cor": "branco"
+        },
+        {
+          "texto": "PAGOU?",
+          "cor": "vermelho"
+        }
+      ]
+    },
+    {
+      "clipe": 6,
+      "inicio": 1.6,
+      "fim": 3.2,
+      "linhas": [
+        {
+          "texto": "LIGUE PRO",
+          "cor": "branco"
+        },
+        {
+          "texto": "BANCO",
+          "cor": "branco"
+        },
+        {
+          "texto": "NA HORA",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 6,
+      "inicio": 3.2,
+      "fim": 5.0,
+      "linhas": [
+        {
+          "texto": "PEÇA A",
+          "cor": "branco"
+        },
+        {
+          "texto": "DEVOLUÇÃO",
+          "cor": "amarelo"
+        },
+        {
+          "texto": "(MED DO PIX)",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 6,
+      "inicio": 5.1,
+      "fim": 6.4,
+      "linhas": [
+        {
+          "texto": "REGISTRE O",
+          "cor": "branco"
+        },
+        {
+          "texto": "B.O.",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 6,
+      "inicio": 6.4,
+      "fim": 7.9,
+      "linhas": [
+        {
+          "texto": "E AVISE SEU",
+          "cor": "branco"
+        },
+        {
+          "texto": "ADVOGADO.",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 7,
+      "inicio": 0.0,
+      "fim": 1.5,
+      "linhas": [
+        {
+          "texto": "ADVOGADO",
+          "cor": "branco"
+        },
+        {
+          "texto": "DE VERDADE",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 7,
+      "inicio": 1.5,
+      "fim": 3.2,
+      "linhas": [
+        {
+          "texto": "NÃO PEDE",
+          "cor": "amarelo"
+        },
+        {
+          "texto": "PIX.",
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "clipe": 7,
+      "inicio": 4.95,
+      "fim": 6.2,
+      "linhas": [
+        {
+          "texto": "MANDA ESSE",
+          "cor": "branco"
+        },
+        {
+          "texto": "VÍDEO",
+          "cor": "branco"
+        }
+      ]
+    },
+    {
+      "clipe": 7,
+      "inicio": 6.2,
+      "fim": 7.9,
+      "linhas": [
+        {
+          "texto": "PRA QUEM",
+          "cor": "branco"
+        },
+        {
+          "texto": "VOCÊ AMA.",
+          "cor": "amarelo"
+        }
+      ]
+    }
+  ],
+  "tela_celular": {
+    "clipe": 1,
+    "duracao_insert": 1.4,
+    "zoom_por_quadro": 0.0012,
+    "escala_insert": [
+      2160,
+      3840
+    ],
+    "png": "tela_celular.png",
+    "fundo_quadro_s": 0.3,
+    "tamanho": [
+      720,
+      1280
+    ],
+    "hora_status": "9:41",
+    "contato": "Dr. Valdomiro Advocacia",
+    "status": "online",
+    "baloes": [
+      {
+        "linhas": [
+          {
+            "texto": "Bom dia, dona Célia!",
+            "negrito": false
+          },
+          {
+            "texto": "Seu processo saiu.",
+            "negrito": true
+          }
+        ],
+        "hora": "16:02"
+      },
+      {
+        "linhas": [
+          {
+            "texto": "Valor liberado:",
+            "negrito": false
+          },
+          {
+            "texto": "R$ 48.000,00",
+            "negrito": true
+          }
+        ],
+        "hora": "16:02"
+      },
+      {
+        "linhas": [
+          {
+            "texto": "Só falta o Pix das custas",
+            "negrito": false
+          },
+          {
+            "texto": "para liberar hoje:",
+            "negrito": false
+          },
+          {
+            "texto": "R$ 2.300,00",
+            "negrito": true
+          }
+        ],
+        "hora": "16:03"
+      },
+      {
+        "linhas": [
+          {
+            "texto": "Chave Pix aleatória:",
+            "negrito": false
+          },
+          {
+            "texto": "7f3a91c2-0b4e-4d18",
+            "negrito": true
+          }
+        ],
+        "hora": "16:03"
+      }
+    ],
+    "campo_texto": "Mensagem"
+  },
+  "correcoes_clipes": [
+    {
+      "clipe": 2,
+      "tipo": "desfocar_mascara",
+      "mascara": "mascara2.png",
+      "mascara_tamanho": [
+        720,
+        1280
+      ],
+      "boxblur": "24:3",
+      "ate_s": 2.27,
+      "motivo": "monitor com texto em inglês no começo"
+    },
+    {
+      "clipe": 7,
+      "tipo": "desfocar_faixa",
+      "crop": [
+        720,
+        260,
+        0,
+        1000
+      ],
+      "boxblur": "30:4",
+      "desde_s": 5.4,
+      "motivo": "legenda falsa que o Veo escreveu no fim"
+    }
+  ],
+  "selo": {
+    "texto": "Art. 171, § 2º-A, CP (Lei 15.397/2026)",
+    "inicio": 32,
+    "fim": 48,
+    "tamanho": 34,
+    "peso": 700,
+    "x": 60,
+    "y": 1540,
+    "altura": 62,
+    "raio": 14,
+    "fundo": [
+      10,
+      20,
+      40,
+      200
+    ]
+  },
+  "cartao_final": {
+    "duracao": 2.5,
+    "fade_in": 0.3,
+    "fundo": [
+      12,
+      14,
+      22
+    ],
+    "y": 700,
+    "frases": [
+      {
+        "texto": "ADVOGADO DE VERDADE",
+        "tamanho": 74,
+        "cor": "branco"
+      },
+      {
+        "texto": "NÃO PEDE PIX.",
+        "tamanho": 96,
+        "cor": "amarelo"
+      }
+    ],
+    "aviso_linhas": [
+      "Personagens e nomes fictícios.",
+      "Conteúdo informativo, não é orientação",
+      "para caso concreto.",
+      "Vídeo feito com IA."
+    ],
+    "aviso_tamanho": 40,
+    "aviso_peso": 500,
+    "aviso_cor": [
+      200,
+      205,
+      215
+    ],
+    "aviso_passo": 58
+  },
+  "aviso_final": "Personagens e nomes fictícios. Conteúdo informativo, não é orientação para caso concreto. Vídeo feito com IA.",
+  "base_legal": "Art. 171, caput e § 2º-A, do Código Penal, com redação da Lei 15.397/2026 (planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm); prevenção: cartilha OAB SP e campanha TRF3 2025."
+}
